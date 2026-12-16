@@ -19,11 +19,11 @@ dependencies:
   - jupyterhub-base==5.5.5
   - jupyterlab==4.6.7
   - jupyter-archive==3.4.0
-  - jupyter_server==2.20.0
+  - jupyter_server==2.21.2
   - jupyterlab-git==0.54.0
   - jupyterlab_rise==0.43.1
   - jupytext==1.19.3
-  - notebook==7.6.3
+  - notebook==7.6.6
   - python==3.13.*
   - pip #==26.1.2
   - regex==2026.5.9
@@ -33,7 +33,7 @@ dependencies:
   - jupyter-rsession-proxy==2.5.1
 
   # vscode
-  - code-server==4.124.2
+  - code-server==4.150.0
   - jupyter-vscode-proxy==0.7
   - jupyter-server-proxy==4.5.0
 
@@ -41,6 +41,8 @@ dependencies:
   - sagelib==10.9
 
   # data science
+  - altair==6.4.0
+  - bokeh==3.10.2
   - csvkit==2.2.0
   - datascience==0.18.1
   - matplotlib-base==3.11.2
@@ -50,6 +52,7 @@ dependencies:
   - openpyxl==3.1.5
   - pandas==3.0.3
   - plotly==6.8.0
+  - plotnine==0.15.9
   - pyarrow==24.0.0
   - pytest==9.1.0
   - scikit-learn==1.9.0
@@ -75,7 +78,7 @@ dependencies:
 
     # r2d installs jupyter-shiny-proxy, but in the base python env, not in the updated one
     - jupyter-shiny-proxy==1.4
-    - nbconvert[webpdf]==7.17.1
+    - nbconvert[webpdf]==7.18.0
     - otter-grader==6.1.6
 
     # tensorflow has no conda-forge cp313 build; install from PyPI (cp313 wheel) under python 3.13
